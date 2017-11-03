@@ -1,6 +1,6 @@
 L'intefaccia è struttura in due parti: un pannello di configurazione e una zona dedicata alla visualizzazione dei dati
 
-![](https://ibb.co/cnfyyG)
+![](https://image.ibb.co/mnnNQw/Screen_Shot_2017_11_03_at_20_12_02.png)
 
 # Il pannello di configurazione
 
