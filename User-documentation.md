@@ -1,6 +1,6 @@
 # Introduzione
-Il progetto "Human data interaction in Lombardia" è un progetto per monitorare e visualizzare il livello di engagement dei dataseti del portale Open Data Lombardia.
-L'intefaccia è struttura in due parti: un pannello di configurazione e una zona dedicata alla visualizzazione dei dati
+La piattaforma consiste in una web app che utilizza le API del portale Open Data Lombardia per per monitorare e visualizzare l'indice di engagement (Odabes) dei dataset pubblicati attraverso tale piattaforma. 
+L'interfaccia è struttura in due parti: un pannello di configurazione e una zona dedicata alla visualizzazione dei dati
 
 ![](https://image.ibb.co/mnnNQw/Screen_Shot_2017_11_03_at_20_12_02.png)
 
