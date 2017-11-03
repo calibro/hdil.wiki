@@ -13,7 +13,8 @@ Nella parte sinistra dello schermo ci sono i filtri che permettono di filtrare i
 Nella parte destra dello schermo sono presenti le visualizzazioni relative all'indice Odabes. 
 L'utente può decidere attraverso le opzioni "Mostra" la granularità e l'aggregazione del dato scegliendo fra "Categorie", "Tipologie" o "Dataset".
 Le visualizzazioni possono rappresentare il valore aggregato o l'evoluzione temporale dell'indice. Attraverso le opzioni "Mostra Odabes" è possibile passare da un tipo di visualizzazione all'altro. 
-Scegliendo l'opzione "Evoluzione", l'indice Odabes sarà visualizzato attracerso un istogramma interattivo. Passando con il mouse sopra il grafico è possibile accedere al dato puntuale. L'opzione "Stessa scala" se attivata, riscala gli assi in maniera indipendente permettendo un raffronto più facile fra entità che hanno scale molto diverse fra loro.
+Scegliendo l'opzione "Evoluzione", l'indice Odabes sarà visualizzato attracerso un istogramma interattivo. Passando con il mouse sopra il grafico è possibile accedere al dato puntuale. L'opzione "Stessa scala" se non attivata, riscala gli assi in maniera indipendente permettendo un raffronto più facile fra entità che hanno scale molto diverse fra loro.
 Alla destra delle visualizzazioni i dati puntuali relativi a "Download", "Visualizzazioni" e "Voti" sono mostrati anche in formato tabellare. 
 
+![](https://media.giphy.com/media/3o6gg0KE2Kd2dSKdHi/giphy.gif)
 
